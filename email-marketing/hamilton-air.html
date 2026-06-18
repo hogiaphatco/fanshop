@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Hamilton Air – Bay Cùng Đam Mê</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { margin: 0; padding: 0; background-color: #0a0e1a; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table { border-spacing: 0; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    td { padding: 0; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+    a { text-decoration: none; }
+
+    /* Custom */
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+    .email-wrapper {
+      background-color: #0a0e1a;
+      width: 100%;
+      padding: 40px 20px;
+    }
+
+    .email-container {
+      max-width: 620px;
+      margin: 0 auto;
+      background-color: #0d1220;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 80px rgba(0,0,0,0.6);
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #0d1220 0%, #1a2340 50%, #0d1220 100%);
+      padding: 36px 40px 28px;
+      text-align: center;
+      border-bottom: 1px solid rgba(200, 160, 60, 0.2);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header::before {
+      content: '';
+      position: absolute;
+      top: -60px; left: -60px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(200,160,60,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .header::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; right: -40px;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(41,98,255,0.10) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .logo-area {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .logo-icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, #c8a03c, #f0cc6a);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      box-shadow: 0 4px 16px rgba(200,160,60,0.4);
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 26px;
+      font-weight: 900;
+      color: #f5f0e8;
+      letter-spacing: 1.5px;
+    }
+
+    .logo-text span {
+      color: #c8a03c;
+    }
+
+    .header-tagline {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(200,160,60,0.8);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, #1a2340 0%, #111828 60%, #0d1220 100%);
+      padding: 60px 40px 50px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-stars {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.7) 1px, transparent 1px),
+        radial-gradient(circle, rgba(255,255,255,0.4) 1px, transparent 1px),
+        radial-gradient(circle, rgba(255,255,255,0.3) 1px, transparent 1px);
+      background-size: 120px 120px, 80px 80px, 150px 150px;
+      background-position: 0 0, 40px 40px, 70px 10px;
+      opacity: 0.3;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(200,160,60,0.15), rgba(200,160,60,0.05));
+      border: 1px solid rgba(200,160,60,0.35);
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #c8a03c;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 44px;
+      font-weight: 900;
+      color: #f5f0e8;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .hero-title .highlight {
+      color: #c8a03c;
+      display: block;
+    }
+
+    .hero-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      font-weight: 300;
+      color: rgba(245,240,232,0.65);
+      line-height: 1.7;
+      max-width: 440px;
+      margin: 0 auto 36px;
+      position: relative;
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #c8a03c, #f0cc6a);
+      color: #0a0e1a;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 16px 40px;
+      border-radius: 50px;
+      box-shadow: 0 8px 32px rgba(200,160,60,0.4);
+      position: relative;
+      transition: all 0.3s ease;
+    }
+
+    .hero-cta:hover {
+      box-shadow: 0 12px 48px rgba(200,160,60,0.6);
+      transform: translateY(-2px);
+    }
+
+    /* Stats Bar */
+    .stats-bar {
+      background: rgba(200,160,60,0.06);
+      border-top: 1px solid rgba(200,160,60,0.15);
+      border-bottom: 1px solid rgba(200,160,60,0.15);
+      padding: 24px 40px;
+      display: table;
+      width: 100%;
+    }
+
+    .stats-bar table {
+      width: 100%;
+    }
+
+    .stat-item {
+      text-align: center;
+      padding: 0 16px;
+    }
+
+    .stat-number {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: #c8a03c;
+      display: block;
+    }
+
+    .stat-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      color: rgba(245,240,232,0.5);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      display: block;
+      margin-top: 4px;
+    }
+
+    /* Section */
+    .section {
+      padding: 48px 40px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #f5f0e8;
+      margin-bottom: 8px;
+    }
+
+    .section-subtitle {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: rgba(245,240,232,0.5);
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* Products Grid */
+    .products-grid {
+      display: table;
+      width: 100%;
+      border-spacing: 0;
+    }
+
+    .product-card {
+      background: linear-gradient(135deg, #141c2e, #1a2340);
+      border: 1px solid rgba(200,160,60,0.15);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 16px;
+      transition: all 0.3s ease;
+    }
+
+    .product-img-area {
+      background: linear-gradient(135deg, #1e2d4a, #253252);
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-img-area::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 60px;
+      background: linear-gradient(to top, #141c2e, transparent);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 12px; right: 12px;
+      background: linear-gradient(135deg, #c8a03c, #f0cc6a);
+      color: #0a0e1a;
+      font-family: 'Inter', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+
+    .product-body {
+      padding: 20px;
+    }
+
+    .product-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #f5f0e8;
+      margin-bottom: 6px;
+    }
+
+    .product-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: rgba(245,240,232,0.55);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .product-price {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #c8a03c;
+    }
+
+    .product-price .old-price {
+      font-size: 14px;
+      color: rgba(245,240,232,0.35);
+      text-decoration: line-through;
+      margin-right: 8px;
+      font-weight: 400;
+    }
+
+    .product-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, rgba(200,160,60,0.15), rgba(200,160,60,0.05));
+      border: 1px solid rgba(200,160,60,0.4);
+      color: #c8a03c;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border-radius: 50px;
+    }
+
+    /* Deal Banner */
+    .deal-banner {
+      margin: 0 40px 40px;
+      background: linear-gradient(135deg, #1e2d4a 0%, #253252 50%, #1a2340 100%);
+      border: 1px solid rgba(200,160,60,0.25);
+      border-radius: 16px;
+      padding: 36px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .deal-banner::before {
+      content: '';
+      position: absolute;
+      top: -40px; left: -40px;
+      width: 160px; height: 160px;
+      background: radial-gradient(circle, rgba(200,160,60,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .deal-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; right: -40px;
+      width: 160px; height: 160px;
+      background: radial-gradient(circle, rgba(41,98,255,0.10) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .deal-tag {
+      display: inline-block;
+      background: rgba(200,160,60,0.1);
+      border: 1px solid rgba(200,160,60,0.3);
+      border-radius: 20px;
+      padding: 5px 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #c8a03c;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    .deal-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: #f5f0e8;
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .deal-title .gold { color: #c8a03c; }
+
+    .deal-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: rgba(245,240,232,0.6);
+      line-height: 1.7;
+      max-width: 400px;
+      margin: 0 auto 24px;
+      position: relative;
+    }
+
+    .deal-code-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: rgba(0,0,0,0.3);
+      border: 1px dashed rgba(200,160,60,0.4);
+      border-radius: 10px;
+      padding: 14px 24px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .deal-code-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(245,240,232,0.5);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .deal-code {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: #c8a03c;
+      letter-spacing: 3px;
+    }
+
+    .deal-cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #c8a03c, #f0cc6a);
+      color: #0a0e1a;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      border-radius: 50px;
+      box-shadow: 0 8px 28px rgba(200,160,60,0.35);
+      position: relative;
+    }
+
+    .deal-expire {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: rgba(245,240,232,0.4);
+      margin-top: 14px;
+      position: relative;
+    }
+
+    /* Benefits */
+    .benefits {
+      padding: 0 40px 48px;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .benefit-icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, rgba(200,160,60,0.15), rgba(200,160,60,0.05));
+      border: 1px solid rgba(200,160,60,0.25);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .benefit-text { flex: 1; }
+
+    .benefit-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #f5f0e8;
+      margin-bottom: 4px;
+    }
+
+    .benefit-desc {
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      color: rgba(245,240,232,0.5);
+      line-height: 1.6;
+    }
+
+    /* Social Proof */
+    .testimonial {
+      margin: 0 40px 48px;
+      background: linear-gradient(135deg, rgba(200,160,60,0.06), rgba(200,160,60,0.02));
+      border: 1px solid rgba(200,160,60,0.18);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .stars {
+      color: #c8a03c;
+      font-size: 18px;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-text {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px;
+      font-style: italic;
+      color: rgba(245,240,232,0.85);
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, #c8a03c, #f0cc6a);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #0a0e1a;
+    }
+
+    .author-info .name {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: #f5f0e8;
+    }
+
+    .author-info .role {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: rgba(245,240,232,0.45);
+    }
+
+    /* Footer */
+    .email-footer {
+      background: rgba(0,0,0,0.25);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 36px 40px;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 900;
+      color: #f5f0e8;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .footer-logo span { color: #c8a03c; }
+
+    .footer-tagline {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: rgba(245,240,232,0.4);
+      margin-bottom: 24px;
+    }
+
+    .footer-links {
+      margin-bottom: 24px;
+    }
+
+    .footer-links a {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: rgba(245,240,232,0.5);
+      margin: 0 12px;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #c8a03c;
+    }
+
+    .footer-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      margin: 20px 0;
+    }
+
+    .footer-address {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      color: rgba(245,240,232,0.3);
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    .footer-unsubscribe {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      color: rgba(245,240,232,0.3);
+    }
+
+    .footer-unsubscribe a {
+      color: rgba(200,160,60,0.6);
+      text-decoration: underline;
+    }
+
+    /* Divider */
+    .section-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      margin: 0 40px;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 480px) {
+      .email-wrapper { padding: 20px 12px; }
+      .header { padding: 28px 24px 20px; }
+      .hero { padding: 44px 24px 40px; }
+      .hero-title { font-size: 32px; }
+      .section { padding: 36px 24px; }
+      .deal-banner { margin: 0 24px 36px; padding: 28px 24px; }
+      .benefits { padding: 0 24px 36px; }
+      .testimonial { margin: 0 24px 36px; }
+      .email-footer { padding: 28px 24px; }
+      .section-divider { margin: 0 24px; }
+      .stat-number { font-size: 22px; }
+      .deal-title { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrapper">
+    <div class="email-container">
+
+      <!-- ═══════════════ HEADER ═══════════════ -->
+      <div class="header">
+        <div class="logo-area">
+          <div class="logo-icon">✈</div>
+          <div class="logo-text">Hamilton <span>Air</span></div>
+        </div>
+        <div class="header-tagline">Premium Fan Experience · Est. 2024</div>
+      </div>
+
+      <!-- ═══════════════ HERO ═══════════════ -->
+      <div class="hero">
+        <div class="hero-stars"></div>
+        <div class="hero-badge">✦ Bộ Sưu Tập Hè 2026 ✦</div>
+        <h1 class="hero-title">
+          Bay Vào Mùa Hè
+          <span class="highlight">Cùng Hamilton Air</span>
+        </h1>
+        <p class="hero-subtitle">
+          Khám phá bộ sưu tập fan merchandise độc quyền — thiết kế đẳng cấp,
+          chất liệu cao cấp, dành riêng cho những người đam mê thực sự.
+        </p>
+        <a href="#shop" class="hero-cta">Mua Ngay · Ưu Đãi Đến 40%</a>
+      </div>
+
+      <!-- ═══════════════ STATS BAR ═══════════════ -->
+      <div class="stats-bar">
+        <table width="100%">
+          <tr>
+            <td class="stat-item" style="border-right: 1px solid rgba(200,160,60,0.15);">
+              <span class="stat-number">50K+</span>
+              <span class="stat-label">Fan Hội Viên</span>
+            </td>
+            <td class="stat-item" style="border-right: 1px solid rgba(200,160,60,0.15);">
+              <span class="stat-number">200+</span>
+              <span class="stat-label">Sản Phẩm</span>
+            </td>
+            <td class="stat-item">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Đánh Giá</span>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- ═══════════════ PRODUCTS ═══════════════ -->
+      <div class="section">
+        <div class="section-title">Sản Phẩm Nổi Bật</div>
+        <p class="section-subtitle">Những thiết kế được yêu thích nhất mùa này</p>
+
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-img-area" style="font-size: 80px;">
+            🧥
+            <span class="product-tag">Bán Chạy</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Hamilton Air Classic Jacket</div>
+            <p class="product-desc">Áo khoác cao cấp với logo thêu tỉ mỉ, vải chống gió chuẩn premium. Giới hạn 500 chiếc toàn cầu.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">2.800.000đ</span>
+                1.990.000đ
+              </div>
+              <a href="#" class="product-btn">Chọn Mua</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-img-area" style="font-size: 80px;">
+            🎽
+            <span class="product-tag" style="background: linear-gradient(135deg,#2962ff,#448aff); color:#fff;">Mới Ra</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Sky Series Polo Shirt</div>
+            <p class="product-desc">Polo cổ bẻ phong cách, thêu logo Hamilton Air nổi bật. Chất liệu cotton Pima 100% siêu thoáng mát.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">950.000đ</span>
+                650.000đ
+              </div>
+              <a href="#" class="product-btn">Chọn Mua</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-img-area" style="font-size: 80px;">
+            🎒
+          </div>
+          <div class="product-body">
+            <div class="product-name">Altitude Backpack Pro</div>
+            <p class="product-desc">Balo đa năng 30L chống thấm nước, ngăn laptop 15", in logo Hamilton Air phản quang độc đáo.</p>
+            <div class="product-footer">
+              <div class="product-price">
+                <span class="old-price">1.500.000đ</span>
+                1.100.000đ
+              </div>
+              <a href="#" class="product-btn">Chọn Mua</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="section-divider" />
+
+      <!-- ═══════════════ DEAL BANNER ═══════════════ -->
+      <div class="deal-banner" style="margin-top: 40px;">
+        <div class="deal-tag">⚡ Flash Sale · 48 Giờ ⚡</div>
+        <h2 class="deal-title">Giảm <span class="gold">40%</span> Toàn Bộ<br>Bộ Sưu Tập Premium</h2>
+        <p class="deal-desc">
+          Áp dụng từ nay đến hết 20/06/2026. Nhập mã bên dưới
+          khi thanh toán để nhận ngay ưu đãi đặc biệt.
+        </p>
+        <div class="deal-code-box">
+          <span class="deal-code-label">Mã Ưu Đãi</span>
+          <span class="deal-code">HAMILAIR40</span>
+        </div>
+        <br />
+        <a href="#" class="deal-cta">Mua Ngay Với Mã Giảm Giá</a>
+        <span class="deal-expire">⏰ Kết thúc: 23:59 ngày 20/06/2026 · Không áp dụng cùng KM khác</span>
+      </div>
+
+      <!-- ═══════════════ BENEFITS ═══════════════ -->
+      <div class="benefits">
+        <div class="section-title" style="margin-bottom: 24px;">Tại Sao Chọn Hamilton Air?</div>
+
+        <div class="benefit-item">
+          <div class="benefit-icon">🚀</div>
+          <div class="benefit-text">
+            <div class="benefit-title">Giao Hàng Siêu Tốc</div>
+            <div class="benefit-desc">Giao trong 24h tại Hà Nội & TP.HCM, 2–3 ngày toàn quốc. Miễn phí giao cho đơn từ 500.000đ.</div>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <div class="benefit-icon">🛡️</div>
+          <div class="benefit-text">
+            <div class="benefit-title">Hàng Chính Hãng 100%</div>
+            <div class="benefit-desc">Cam kết hàng chính hãng, được chứng nhận bởi Hamilton Air HQ. Đổi trả miễn phí trong 30 ngày.</div>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <div class="benefit-icon">💎</div>
+          <div class="benefit-text">
+            <div class="benefit-title">Chương Trình VIP Member</div>
+            <div class="benefit-desc">Tích điểm mỗi đơn hàng, nhận quà sinh nhật, ưu đãi early access bộ sưu tập giới hạn.</div>
+          </div>
+        </div>
+
+        <div class="benefit-item">
+          <div class="benefit-icon">🎁</div>
+          <div class="benefit-text">
+            <div class="benefit-title">Gói Quà Tặng Miễn Phí</div>
+            <div class="benefit-desc">Tất cả đơn hàng đều được đóng gói premium trong hộp quà Hamilton Air thương hiệu.</div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="section-divider" />
+
+      <!-- ═══════════════ TESTIMONIAL ═══════════════ -->
+      <div class="testimonial" style="margin-top: 40px;">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          "Hamilton Air Fanshop là nơi duy nhất tôi tin tưởng mua merchandise.
+          Chất lượng sản phẩm vượt xa kỳ vọng, đóng gói tuyệt đẹp và
+          giao hàng cực nhanh. Đã mua 5 lần và chưa bao giờ thất vọng!"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">T</div>
+          <div class="author-info">
+            <div class="name">Nguyễn Thành Trung</div>
+            <div class="role">Fan Hội Viên Platinum · TP. Hồ Chí Minh</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════════════ FOOTER ═══════════════ -->
+      <div class="email-footer">
+        <div class="footer-logo">Hamilton <span>Air</span></div>
+        <div class="footer-tagline">Bay Cùng Đam Mê · Premium Fan Experience</div>
+
+        <div class="footer-links">
+          <a href="#">Shop</a>
+          <a href="#">Về Chúng Tôi</a>
+          <a href="#">Chính Sách</a>
+          <a href="#">Liên Hệ</a>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+          <a href="#" style="display:inline-block; width:36px; height:36px; background:rgba(200,160,60,0.1); border:1px solid rgba(200,160,60,0.25); border-radius:50%; line-height:36px; text-align:center; font-size:16px; margin:0 4px; color: #c8a03c;">f</a>
+          <a href="#" style="display:inline-block; width:36px; height:36px; background:rgba(200,160,60,0.1); border:1px solid rgba(200,160,60,0.25); border-radius:50%; line-height:36px; text-align:center; font-size:16px; margin:0 4px; color: #c8a03c;">in</a>
+          <a href="#" style="display:inline-block; width:36px; height:36px; background:rgba(200,160,60,0.1); border:1px solid rgba(200,160,60,0.25); border-radius:50%; line-height:36px; text-align:center; font-size:16px; margin:0 4px; color: #c8a03c;">ig</a>
+          <a href="#" style="display:inline-block; width:36px; height:36px; background:rgba(200,160,60,0.1); border:1px solid rgba(200,160,60,0.25); border-radius:50%; line-height:36px; text-align:center; font-size:16px; margin:0 4px; color: #c8a03c;">tk</a>
+        </div>
+
+        <hr class="footer-divider" />
+
+        <p class="footer-address">
+          Hamilton Air Fanshop · 123 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh<br>
+          Điện thoại: 1800-HAMILTON · Email: hello@hamiltonair.vn
+        </p>
+        <p class="footer-unsubscribe">
+          Bạn nhận email này vì đã đăng ký nhận tin từ Hamilton Air Fanshop.<br>
+          <a href="#">Hủy đăng ký</a> · <a href="#">Xem trên trình duyệt</a> · <a href="#">Chính sách bảo mật</a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
